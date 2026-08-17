@@ -1,0 +1,52 @@
+# Patient-level and generated data
+data/
+outputs/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.rds
+*.rdata
+*.RData
+*.dta
+*.sav
+*.sql.gz
+
+# Manuscripts, figures, tables, and archives
+*.doc
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+config.local.*
+
+# Local caches
+__pycache__/
+*.py[cod]
+.Rhistory
+.Rproj.user/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Explicitly prohibited derived exports
+*event_level*
+*screening_level*
+*hospital_audit*
+*patient_level*
