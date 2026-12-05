@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the associated article and this repository."
-title: "Sepsis Corrected-Sodium Calibration: Reproducibility Code"
+title: "Given follow-up glucose, Katz correction modestly improves average sodium estimates, but individual errors remain wide in hyperglycemic adults with sepsis"
 type: software
 authors:
   - family-names: Liu
@@ -11,5 +11,5 @@ authors:
     given-names: Lan
 repository-code: "https://github.com/shuaiwang619-bot/sepsis-corrected-sodium-calibration"
 license: MIT
-version: 1.0.0
-date-released: 2026-08-17
+version: 1.1.0
+date-released: 2026-12-05

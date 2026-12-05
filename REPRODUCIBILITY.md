@@ -14,6 +14,8 @@ outputs/mimic_corrected_sodium_calibration_final_20260730/
 outputs/eicu_corrected_sodium_calibration_20260730/
 ```
 
+The steps below reproduce the initial submission. Once the inputs have been generated, follow [Revision analyses](README.md#revision-analyses) for version 1.1.0.
+
 ## Run order
 
 ### 1. Construct the two cohorts

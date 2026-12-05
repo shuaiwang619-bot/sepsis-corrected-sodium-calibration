@@ -32,3 +32,31 @@ Hillier 2.4 versus no correction in eICU-CRD:
 - The confidence intervals for the MSE-optimal coefficients do not overlap.
 
 All four cross-database MSE transport comparisons yielded higher RMSE than Katz, with 95% confidence intervals excluding zero.
+
+## Revision checkpoints
+
+These comparisons are reported in the revised manuscript (Table 2A and Supplementary Tables S3, S6 and S7). Each difference is the mean within-patient difference in absolute estimation error, in mmol/L. A negative value favors the first method. Each row includes a percentile 95% bootstrap interval.
+
+| Analysis | Cohort | Contrast | ΔMAE | Lower | Upper |
+| --- | --- | --- | ---: | ---: | ---: |
+| Overall | MIMIC-IV | Katz − Hillier | −0.044 | −0.088 | −0.001 |
+| Overall | eICU-CRD | Katz − Hillier | −0.179 | −0.261 | −0.102 |
+| Strict crisis exclusion | MIMIC-IV | Katz − Hillier | −0.047 | −0.088 | −0.002 |
+| Strict crisis exclusion | eICU-CRD | Katz − Hillier | −0.179 | −0.261 | −0.102 |
+| Broad crisis exclusion | MIMIC-IV | Katz − Hillier | −0.053 | −0.098 | −0.007 |
+| Broad crisis exclusion | eICU-CRD | Katz − Hillier | −0.168 | −0.251 | −0.086 |
+| Broad crisis exclusion | MIMIC-IV | Katz − no correction | −0.311 | −0.405 | −0.224 |
+| Broad crisis exclusion | eICU-CRD | Katz − no correction | −0.181 | −0.326 | −0.014 |
+| Baseline-weighted | MIMIC-IV | Katz − Hillier | −0.049 | −0.082 | −0.013 |
+| Baseline-weighted | eICU-CRD | Katz − Hillier | −0.132 | −0.199 | −0.063 |
+| Baseline-weighted | MIMIC-IV | Katz − no correction | −0.269 | −0.343 | −0.198 |
+| Baseline-weighted | eICU-CRD | Katz − no correction | −0.251 | −0.366 | −0.141 |
+| Insulin documented | MIMIC-IV | Katz − Hillier | −0.091 | −0.153 | −0.031 |
+| No insulin administration record | MIMIC-IV | Katz − Hillier | −0.013 | −0.074 | 0.054 |
+| Isotonic fluid ≥1,000 mL | MIMIC-IV | Katz − Hillier | −0.111 | −0.181 | −0.043 |
+
+The broad crisis exclusion removed 450 MIMIC-IV patients and 253 eICU-CRD patients. In eICU-CRD, the absolute standardized difference in baseline sampling time was 0.520 after baseline-only weighting and 0.516 with the first-day score included. Across the same models, the first-day APACHE IVa standardized difference fell from 0.309 to 0.124 (Supplementary Table S6B).
+
+In MIMIC-IV, at least one SOFA component was unmeasured in 32.9% of patients with eligible follow-up and 54.7% of those without it. Among patients with shared measurement patterns, standardization reduced the mean score difference from 1.91 to 0.92 points (Supplementary Table S6C).
+
+Insulin administration was documented between samples in 617 MIMIC-IV patients (40.1%). Continuous insulin infusion was recorded in 75 eICU-CRD patients (11.7%) at 35 of 129 hospitals (Results and Supplementary Tables S7–S8).
